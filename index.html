@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Admission Portal</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Banner -->
+    <header>
+        <h1>KCA UNIVERSITY</h1>
+        <p>Online Admission Portal</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Application Form -->
+    <section class="container">
+        <h2>Admission Application Form</h2>
+
+        <form id="admissionForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name">
+
+            <label>Email Address</label>
+            <input type="email" id="email">
+
+            <label>Phone Number</label>
+            <input type="text" id="phone">
+
+            <label>KCSE Index Number</label>
+            <input type="text" id="kcse">
+
+            <label>Course Applied</label>
+            <select id="course">
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Business Information Systems</option>
+                <option>Software Engineering</option>
+            </select>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 KCA University. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
